@@ -160,20 +160,7 @@ Cada proyecto se diseña como un **sistema** y se manipula mediante **objetos** 
 
 ---
 
-### `// 04. MÉTRICAS_DE_INGENIERÍA`
-
-<div align="center">
-  <a href="https://github.com/charlyfullstackdev">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=charlyfullstackdev&show_icons=true&bg_color=0B0F14&title_color=00D1FF&text_color=E6EDF3&icon_color=3DDC97&border_color=161B22&locale=es" alt="Estadísticas de GitHub de charlyfullstackdev" />
-  </a>
-  <a href="https://github.com/charlyfullstackdev">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=charlyfullstackdev&layout=compact&bg_color=0B0F14&title_color=00D1FF&text_color=E6EDF3&border_color=161B22&locale=es" alt="Lenguajes más usados por charlyfullstackdev" />
-  </a>
-</div>
-
----
-
-### `// 05. ECOSISTEMA_Y_COMUNIDAD`
+### `// 04. ECOSISTEMA_Y_COMUNIDAD`
 
 Conecta conmigo para hablar de arquitectura de software, código abierto, emprendimiento tecnológico o proyectos a medida:
 
