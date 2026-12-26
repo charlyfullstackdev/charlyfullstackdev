@@ -3,6 +3,11 @@
 <!--  Arquitectura: Sistémica · POO · Ágil · SCRUM + Estándares + IA        -->
 <!-- ====================================================================== -->
 
+<div align="right">
+  <a href="./README.md"><img src="https://img.shields.io/badge/ES-Espa%C3%B1ol-00D1FF?style=flat-square&logoColor=0B0F14" alt="Versión en Español" /></a>
+  <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-161B22?style=flat-square&logoColor=E6EDF3" alt="Read in English" /></a>
+</div>
+
 <div align="center">
 
   <!-- BANNER PRINCIPAL -->
